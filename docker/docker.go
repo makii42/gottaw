@@ -3,10 +3,9 @@ package docker
 //go:generate mockgen -destination ./docker_mocks.go -package docker -source=docker.go
 
 import (
+	"context"
 	"io"
 	"time"
-
-	"golang.org/x/net/context"
 
 	"github.com/docker/docker/api/types"
 	t "github.com/docker/docker/api/types"
